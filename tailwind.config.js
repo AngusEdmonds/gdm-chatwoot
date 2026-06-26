@@ -40,8 +40,8 @@ const tailwindConfig = {
     extend: {
       fontFamily: {
         sans: defaultSansFonts,
-        inter: ['Inter', ...defaultSansFonts],
-        interDisplay: ['InterDisplay', ...defaultSansFonts],
+        inter: ['Google Sans', ...defaultSansFonts],
+        interDisplay: ['Google Sans', ...defaultSansFonts],
       },
       fontWeight: {
         420: '420',

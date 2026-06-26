@@ -8,6 +8,17 @@
 html,
 body {
   @apply antialiased h-full;
+  font-family: 'GoogleSans',
+    -apple-system,
+    system-ui,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Tahoma,
+    Arial,
+    sans-serif !important;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 .is-mobile {
