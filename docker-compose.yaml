@@ -40,6 +40,8 @@ services:
       - RAILS_ENV=development
     entrypoint: docker/entrypoints/rails.sh
     command: ["bundle", "exec", "rails", "s", "-p", "3000", "-b", "0.0.0.0"]
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
 
   sidekiq:
     <<: *base
@@ -58,6 +60,8 @@ services:
       - NODE_ENV=development
       - RAILS_ENV=development
     command: ["bundle", "exec", "sidekiq", "-C", "config/sidekiq.yml"]
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
 
   vite:
     <<: *base
